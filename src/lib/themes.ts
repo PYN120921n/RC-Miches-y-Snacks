@@ -1,0 +1,1 @@
+export const THEMES: [string, string][] = [['rc-claro', 'RC claro'], ['rc-oscuro', 'RC oscuro'], ['claro', 'Clásico claro'], ['oscuro', 'Clásico oscuro'], ['auto', 'Automático (según tu dispositivo)']];
